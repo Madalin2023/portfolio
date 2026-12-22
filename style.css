@@ -533,6 +533,16 @@ ul { list-style: none; margin: 0; padding: 0; }
   z-index: 1;
 }
 .fig:hover .card-photo::before { transform: translateX(-50%) rotate(2deg) translateY(-2px); }
+.card-photo.is-wide { width: 100%; }
+/* link sotto il brand: freccia ↗ che si sposta al passaggio */
+.photo-link { border-bottom: 1px solid transparent; transition: color .25s, border-color .25s; }
+.photo-link::after {
+  content: "\2197";
+  display: inline-block; margin-left: 6px;
+  transition: transform .25s var(--ease);
+}
+.photo-link:hover { color: var(--blue); border-color: currentColor; }
+.photo-link:hover::after { transform: translate(2px, -2px); }
 .photo-frame { overflow: hidden; background: #f1f2f4; border-radius: 2px; }
 /* bianco e nero come il resto del sito; a colori al passaggio del mouse */
 .photo-img {

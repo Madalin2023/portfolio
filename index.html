@@ -196,8 +196,10 @@
         return card;
       },
       photo(f) {
-        // foto stile polaroid: nastro adesivo in alto, didascalia scritta a mano sotto
+        // foto stile polaroid: nastro adesivo in alto, didascalia scritta a mano sotto.
+        // wide: occupa tutta la colonna (screenshot); href: la riga sotto la didascalia diventa un link
         const card = el('div', 'card card-photo');
+        if (f.wide) card.classList.add('is-wide');
         const frame = el('div', 'photo-frame');
         const img = el('img', 'photo-img');
         img.src = f.src;
@@ -206,7 +208,11 @@
         frame.append(img);
         card.append(frame);
         if (f.caption) card.append(el('p', 'photo-caption', f.caption));
-        if (f.note) card.append(el('p', 'photo-note', f.note));
+        if (f.href) {
+          const p = el('p', 'photo-note');
+          p.append(link(f.href, 'photo-link', f.note || new URL(f.href).hostname.replace(/^www\./, '')));
+          card.append(p);
+        } else if (f.note) card.append(el('p', 'photo-note', f.note));
         return card;
       },
       skill(f) {

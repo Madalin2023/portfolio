@@ -69,7 +69,7 @@
         },
         {
           "type": "photo",
-          "src": "foto4.png",
+          "src": "images/profile.png",
           "alt": "Foto di Madalin Luciu",
           "caption": "Ciao, sono Madalin!",
           "note": "WebOps · Backend"
@@ -126,6 +126,42 @@
             { "text": "Vauxhall", "href": "https://www.vauxhall.co.uk/owners/offers.html" }
           ],
           "disclaimer": "Link a pagine pubbliche che ho realizzato, inseriti a solo scopo dimostrativo. Nessuna finalità pubblicitaria né affiliazione; i marchi appartengono ai rispettivi proprietari."
+        },
+        {
+          "type": "photo",
+          "src": "images/page1.png",
+          "alt": "Pagina Abarth e-Service sulla batteria da trazione realizzata in AEM",
+          "caption": "Abarth",
+          "note": "abarth.it",
+          "href": "https://www.abarth.it/mopar/e-service",
+          "wide": true
+        },
+        {
+          "type": "photo",
+          "src": "images/page2.png",
+          "alt": "Pagina Servizi Jeep realizzata in AEM",
+          "caption": "Jeep",
+          "note": "jeep-official.it",
+          "href": "https://www.jeep-official.it/clienti/servizi-jeep",
+          "wide": true
+        },
+        {
+          "type": "photo",
+          "src": "images/page3.png",
+          "alt": "Pagina Peugeot sui lubrificanti TotalEnergies realizzata in AEM",
+          "caption": "Peugeot",
+          "note": "peugeot.it",
+          "href": "https://www.peugeot.it/post-vendita-e-servizi/servizio-cambio-olio.html",
+          "wide": true
+        },
+        {
+          "type": "photo",
+          "src": "images/page4.png",
+          "alt": "Pagina Fiat Controllo freni realizzata in AEM",
+          "caption": "Fiat",
+          "note": "fiat.it",
+          "href": "https://www.fiat.it/professional/clienti/offerte-esclusive",
+          "wide": true
         },
         {
           "type": "checklist",
