@@ -195,6 +195,20 @@
         });
         return card;
       },
+      photo(f) {
+        // foto stile polaroid: nastro adesivo in alto, didascalia scritta a mano sotto
+        const card = el('div', 'card card-photo');
+        const frame = el('div', 'photo-frame');
+        const img = el('img', 'photo-img');
+        img.src = f.src;
+        img.alt = f.alt || '';
+        img.loading = 'lazy';
+        frame.append(img);
+        card.append(frame);
+        if (f.caption) card.append(el('p', 'photo-caption', f.caption));
+        if (f.note) card.append(el('p', 'photo-note', f.note));
+        return card;
+      },
       skill(f) {
         const card = el('div', 'card card-skill');
         // logo del servizio con i suoi colori; senza icona, l'iniziale del nome

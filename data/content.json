@@ -14,6 +14,7 @@
 
   "nav": [
     { "label": "Home", "href": "#home", "covers": ["home"] },
+    { "label": "Chi sono", "href": "#chi-sono", "covers": ["chi-sono"] },
     { "label": "WebOps", "href": "#esperienza", "covers": ["esperienza"] },
     { "label": "Percorso", "href": "#percorso", "covers": ["percorso"] },
     { "label": "Formazione", "href": "#formazione", "covers": ["formazione"] },
@@ -46,6 +47,45 @@
   },
 
   "sections": [
+    {
+      "id": "chi-sono",
+      "indexLabel": "Chi sono",
+      "title": "Chi",
+      "titleFaded": " sono",
+      "layout": "scatter",
+      "figures": [
+        {
+          "type": "window",
+          "url": "madalin-luciu / about",
+          "eyebrow": "Voghera (PV) · Italia",
+          "title": "Madalin Luciu",
+          "subtitle": "WebOps & Backend Developer",
+          "body": "Dal 2022 sono WebOps Developer in Stellantis, dove gestisco in Adobe Experience Manager le pagine di oltre 10 brand automotive europei. Vengo dall'elettronica: diploma ITIS, poi il bootcamp full stack di Aulab e oggi Python con il CS50P di Harvard. Mi piace trasformare un progetto Figma in un sito che funziona e automatizzare tutto quello che si ripete.",
+          "meta": [
+            { "label": "Base", "value": "Voghera (PV)" },
+            { "label": "Lavoro", "value": "Da remoto" },
+            { "label": "Focus", "value": "AEM · PHP · Python" }
+          ]
+        },
+        {
+          "type": "photo",
+          "src": "foto4.png",
+          "alt": "Foto di Madalin Luciu",
+          "caption": "Ciao, sono Madalin!",
+          "note": "WebOps · Backend"
+        },
+        {
+          "type": "checklist",
+          "title": "Cosa mi porto dietro",
+          "items": [
+            { "text": "Problem solving nato tra impianti elettrici e riparazioni", "checked": true },
+            { "text": "Precisione nel controllo qualità delle pagine", "checked": true },
+            { "text": "Lavoro di squadra con Jira, dal brief al go-live", "checked": true },
+            { "text": "Voglia di imparare: ora Python e React", "checked": true }
+          ]
+        }
+      ]
+    },
     {
       "id": "esperienza",
       "indexLabel": "WebOps",

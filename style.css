@@ -515,6 +515,50 @@ ul { list-style: none; margin: 0; padding: 0; }
 .status-warn { background: var(--yellow); }
 .status-err { background: var(--accent); }
 
+/* photo (polaroid) */
+.card-photo {
+  width: min(100%, 280px);
+  margin-left: auto;
+  padding: 14px 14px 18px;
+}
+/* nastro adesivo giallo fluo */
+.card-photo::before {
+  content: "";
+  position: absolute; top: -13px; left: 50%;
+  width: 96px; height: 26px;
+  background: rgba(228, 255, 26, .78);
+  box-shadow: 0 2px 6px -2px rgba(0, 0, 0, .35);
+  transform: translateX(-50%) rotate(-4deg);
+  transition: transform .5s var(--ease);
+  z-index: 1;
+}
+.fig:hover .card-photo::before { transform: translateX(-50%) rotate(2deg) translateY(-2px); }
+.photo-frame { overflow: hidden; background: #f1f2f4; border-radius: 2px; }
+/* bianco e nero come il resto del sito; a colori al passaggio del mouse */
+.photo-img {
+  display: block; width: 100%; height: auto;
+  filter: grayscale(1) contrast(1.08);
+  transition: filter .6s var(--ease), transform .6s var(--ease);
+}
+.fig:hover .photo-img { filter: none; transform: scale(1.04); }
+.photo-caption {
+  margin-top: 14px;
+  font-family: var(--f-hand); font-size: 22px; line-height: 1.1;
+  text-align: center; color: var(--card-ink);
+}
+.photo-caption::after {        /* sottolineatura rossa accent che si allunga */
+  content: "";
+  display: block; width: 36px; height: 3px; margin: 8px auto 0;
+  background: var(--accent); border-radius: 2px;
+  transition: width .45s var(--ease);
+}
+.fig:hover .photo-caption::after { width: 84px; }
+.photo-note {
+  margin-top: 10px;
+  font-family: var(--f-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase;
+  text-align: center; color: #7a818a;
+}
+
 /* skill */
 .card-skill { display: grid; grid-template-columns: auto 1fr; gap: 14px 16px; align-items: center; padding: 20px 22px; }
 .skill-initial {
@@ -631,6 +675,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   .stage { display: flex; flex-direction: column; gap: 44px; }
   .section-title { white-space: normal; font-size: clamp(48px, 14vw, 80px); padding: 0 16px; }
   .fig { margin-top: 0 !important; }
+  .card-photo { margin-inline: auto; }
   .stage > .cta { align-self: flex-start; margin-top: 0; }
   .contact { padding: 110px 16px; }
 }
