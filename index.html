@@ -200,6 +200,7 @@
         // wide: occupa tutta la colonna (screenshot); href: la riga sotto la didascalia diventa un link
         const card = el('div', 'card card-photo');
         if (f.wide) card.classList.add('is-wide');
+        if (f.color) card.classList.add('is-color');   // sempre a colori, senza filtro b/n
         const frame = el('div', 'photo-frame');
         const img = el('img', 'photo-img');
         img.src = f.src;

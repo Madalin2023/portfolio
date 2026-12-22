@@ -551,6 +551,7 @@ ul { list-style: none; margin: 0; padding: 0; }
   transition: filter .6s var(--ease), transform .6s var(--ease);
 }
 .fig:hover .photo-img { filter: none; transform: scale(1.04); }
+.card-photo.is-color .photo-img { filter: none; }
 .photo-caption {
   margin-top: 14px;
   font-family: var(--f-hand); font-size: 22px; line-height: 1.1;

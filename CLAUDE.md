@@ -54,7 +54,7 @@ I numeri "FIG. n" e l'indice in basso a sinistra sono calcolati automaticamente.
 | `terminal` | `title`, `lines[]` (`text`, `tone`: `cmd` \| `dim` \| `ok` \| `warn` \| `err`) |
 | `project` | `eyebrow`, `title`, `body`, `tags[]`, `link` opzionale (`label`, `href`) |
 | `report` | `title`, `rows[]` (`label`, `status`: `ok` \| `warn` \| `err`) |
-| `photo` | `src` (percorso immagine in `images/`), `alt`, `caption` opzionale (didascalia scritta a mano), `note` opzionale (riga mono in piccolo), `href` opzionale (la riga `note` sotto la didascalia diventa un link esterno con freccia ↗; la didascalia non è cliccabile), `wide` opzionale (`true`: la card occupa tutta la colonna, per gli screenshot) — card polaroid, foto in b/n che si colora al passaggio |
+| `photo` | `src` (percorso immagine in `images/`), `alt`, `caption` opzionale (didascalia scritta a mano), `note` opzionale (riga mono in piccolo), `href` opzionale (la riga `note` sotto la didascalia diventa un link esterno con freccia ↗; la didascalia non è cliccabile), `wide` opzionale (`true`: la card occupa tutta la colonna, per gli screenshot), `color` opzionale (`true`: foto sempre a colori, senza filtro b/n) — card polaroid, foto in b/n che si colora al passaggio |
 | `skill` | `name`, `category`, `icon` opzionale (percorso SVG in `icons/`, altrimenti iniziale del nome), `level` (0–100) |
 
 Il layout `scatter` è pensato per gruppi di 4 figure; `cluster` per griglie di skill.

@@ -72,7 +72,8 @@
           "src": "images/profile.png",
           "alt": "Foto di Madalin Luciu",
           "caption": "Ciao, sono Madalin!",
-          "note": "WebOps · Backend"
+          "note": "WebOps · Backend",
+          "color": true
         },
         {
           "type": "checklist",
